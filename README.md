@@ -117,8 +117,7 @@ plt.show()
 - Thin protrusions and isolated pixels are eliminated.
 - Object boundaries become smoother.
 
-<img width="399" height="284" alt="image" src="https://github.com/user-attachments/assets/99da3bbf-7aea-4c54-8fa3-cd58d45549f2" />
-
+<img width="515" height="505" alt="image" src="https://github.com/user-attachments/assets/0512dec9-d1b8-497e-a4bb-39520bfc1894" />
 
 ### Closing Operation
 
